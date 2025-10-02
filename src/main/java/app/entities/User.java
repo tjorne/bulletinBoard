@@ -7,6 +7,7 @@ public class User {
     private String password;
     private String email;
     private String role;
+    private boolean isAwesome;
 
     public User(String username, String password) {
         this.username = username;
